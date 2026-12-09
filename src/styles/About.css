@@ -1,0 +1,153 @@
+
+.about-section {
+  padding: 125px 8%;
+  background: #111110;
+  border-top: 1px solid #292929;
+}
+
+.about-heading {
+  margin-bottom: 75px;
+}
+
+.about-heading .section-title {
+  margin-top: 18px;
+}
+
+.about-heading .section-title em {
+  color: #B9A98A;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+}
+
+.about-left {
+  max-width: 550px;
+}
+
+.about-highlight {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(34px, 4vw, 51px);
+  line-height: 1.15;
+  color: #F5F2EC;
+}
+
+.about-divider {
+  width: 55px;
+  height: 1px;
+  background: #B9A98A;
+  margin: 35px 0;
+}
+
+.about-description {
+  max-width: 450px;
+  color: #A6A19A;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #B9A98A;
+  color: #B9A98A;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.about-right {
+  border-top: 1px solid #39352E;
+}
+
+.about-detail {
+  display: grid;
+  grid-template-columns: 45px 1fr;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid #39352E;
+}
+
+.about-detail > span {
+  color: #B9A98A;
+  font-size: 10px;
+}
+
+.about-detail h3 {
+  color: #F5F2EC;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.about-detail p {
+  color: #A6A19A;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.about-detail .detail-status {
+  color: #B9A98A;
+  font-size: 10px;
+  margin-top: 8px;
+}
+
+.about-note {
+  margin-top: 35px;
+  padding: 25px;
+  border: 1px solid #39352E;
+}
+
+.about-note span {
+  color: #B9A98A;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.about-note p {
+  margin-top: 12px;
+  color: #F5F2EC;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .about-section {
+    padding: 90px 5%;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 80px 6%;
+  }
+
+  .about-heading {
+    margin-bottom: 45px;
+  }
+
+  .about-highlight {
+    font-size: 37px;
+  }
+
+  .about-description {
+    font-size: 12px;
+  }
+
+  .about-detail {
+    gap: 12px;
+  }
+}

@@ -1,0 +1,144 @@
+
+.skills-section {
+  padding: 125px 8%;
+  background: #0B0B0B;
+  border-top: 1px solid #292929;
+}
+
+.skills-heading {
+  max-width: 650px;
+  margin-bottom: 65px;
+}
+
+.skills-heading .section-title {
+  margin-top: 18px;
+}
+
+.skills-heading .section-title em {
+  color: #B9A98A;
+}
+
+.skills-intro {
+  max-width: 430px;
+  margin-top: 22px;
+  color: #A6A19A;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.skills-list {
+  border-top: 1px solid #39352E;
+}
+
+.skill-group {
+  display: grid;
+  grid-template-columns: 60px 1fr 30px;
+  align-items: center;
+  gap: 25px;
+  padding: 35px 15px;
+  border-bottom: 1px solid #39352E;
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.skill-group:hover {
+  background: #141311;
+  padding-left: 25px;
+}
+
+.skill-number {
+  align-self: start;
+  color: #B9A98A;
+  font-size: 10px;
+  padding-top: 5px;
+}
+
+.skill-level {
+  color: #B9A98A;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+  margin-bottom: 10px;
+}
+
+.skill-group h3 {
+  color: #F5F2EC;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  padding: 10px 15px;
+  border: 1px solid #39352E;
+  color: #BEB9AF;
+  font-size: 11px;
+}
+
+.skill-arrow {
+  color: #B9A98A;
+  transition: transform 0.3s ease;
+}
+
+.skill-group:hover .skill-arrow {
+  transform: translate(3px, -3px);
+}
+
+.skills-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.skills-footer span {
+  color: #B9A98A;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+}
+
+.skills-footer p {
+  max-width: 350px;
+  color: #858078;
+  font-size: 11px;
+  line-height: 1.8;
+  text-align: right;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .skills-section {
+    padding: 90px 6%;
+  }
+
+  .skill-group {
+    grid-template-columns: 30px 1fr 20px;
+    gap: 12px;
+    padding: 28px 5px;
+  }
+
+  .skill-group h3 {
+    font-size: 26px;
+  }
+
+  .skill-tag {
+    font-size: 10px;
+    padding: 9px 11px;
+  }
+
+  .skills-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .skills-footer p {
+    text-align: left;
+  }
+}
