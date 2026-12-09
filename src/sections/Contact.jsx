@@ -41,7 +41,20 @@ function Contact() {
         body: JSON.stringify(formData),
       });
 
-      const result = await response.json();
+     const responseText = await response.text();
+
+let result;
+
+try {
+  result = JSON.parse(responseText);
+} catch {
+  console.error("Server returned:", responseText);
+  throw new Error("Server error. Please try again later.");
+}
+
+if (!response.ok) {
+  throw new Error(result.message || "Unable to send your message.");
+}
 
       if (!response.ok) {
         throw new Error(result.message || "Unable to send your message.");
